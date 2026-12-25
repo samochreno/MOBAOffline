@@ -26,6 +26,8 @@ This is the first of two prototypes made within a few days. The goal was to get 
 
 ## Videos
 
+GitHub can't play larger videos in the browser. Open one and choose **View raw** to download it.
+
 | Video | Length | What it shows |
 |---|---|---|
 | [Gameplay](docs/videos/01-offline-gameplay.mp4) | 1:30 | Movement, all four ability slots and the free camera |
